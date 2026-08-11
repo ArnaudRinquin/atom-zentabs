@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "underscore-plus": "1.x",
-    "atom-space-pen-views": "^2.0.3"
+    "atom-space-pen-views": "^2.3.0"
   },
   "configSchema": {
     "maximumOpenedTabs": {
