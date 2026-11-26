@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # ZenTabs atom package
 
 Keep your opened tabs below a maximum limit, closing the oldest one first.
